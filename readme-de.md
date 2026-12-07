@@ -1,6 +1,6 @@
 # Bundle 1.0.2
 
-Webseiten-Dateien bündeln. Entwickelt von Anna Svensson.
+Webseiten-Dateien bündeln. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
@@ -71,5 +71,3 @@ Webseite mit gebündelten und ungebündelten Dateien:
 ## Danksagung
 
 Diese Erweiterung enthält [Minify 1.3.75](https://github.com/matthiasmullie/minify) von Matthias Mullie. Danke für die nützliche Bibliothek.
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

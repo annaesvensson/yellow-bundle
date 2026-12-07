@@ -1,6 +1,6 @@
 # Bundle 1.0.2
 
-Bundle website files. Developed by Anna Svensson.
+Bundle website files. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
@@ -71,5 +71,3 @@ Website with bundled and unbundled files:
 ## Acknowledgements
 
 This extension includes [Minify 1.3.75](https://github.com/matthiasmullie/minify) by Matthias Mullie. Thank you for the useful library.
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

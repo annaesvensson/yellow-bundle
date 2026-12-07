@@ -1,6 +1,6 @@
 # Bundle 1.0.2
 
-Bundla webbplatsfiler. Utvecklad av Anna Svensson.
+Bundla webbplatsfiler. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
@@ -71,5 +71,3 @@ Webbplats med bundna och obundna filer:
 ## Tack
 
 Detta tillägg innehåller [Minify 1.3.75](https://github.com/matthiasmullie/minify) av Matthias Mullie. Tack för det användbara biblioteket.
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).
